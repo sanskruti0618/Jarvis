@@ -1,0 +1,5 @@
+/.env
+/.venv
+/temp.mp3
+/tempCodeRunnerFile.py
+/__pycache__
